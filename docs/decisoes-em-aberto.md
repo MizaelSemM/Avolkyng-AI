@@ -21,7 +21,9 @@ Cópia integral de `docs/PRD.md`, seção 17:
 
 ## Observações da organização
 
-Foram levantadas 25 observações ao dividir o PRD. Destas, 4 bloqueiam a Fase 0, 4 bloqueiam a Fase 1 e 17 ficam para resolver depois (3 delas já resolvidas nesta organização). A numeração O1–O25 é a da análise de organização e não corresponde à numeração da seção 17.
+Foram levantadas 25 observações ao dividir o PRD. Destas, 4 bloqueiam a Fase 0, 2 bloqueiam a Fase 1 e 19 ficam para resolver depois (3 resolvidas e 2 com decisão provisória). A numeração O1–O25 é a da análise de organização e não corresponde à numeração da seção 17.
+
+> Atualização: O23 e O18 receberam decisões provisórias. O15 e O17 permanecem em aberto.
 
 ### Bloqueiam a Fase 0
 
@@ -61,18 +63,6 @@ Foram levantadas 25 observações ao dividir o PRD. Destas, 4 bloqueiam a Fase 0
 - **Origem:** §6.1, §11.1 e §11.4.
 - **O que decidir:** o que é apagado, anonimizado ou retido após a exclusão de conta; como conciliar o direito à exclusão com a guarda fiscal, contábil e de comprovantes de pagamento.
 - **Por que bloqueia:** afeta o modelo de dados, o fluxo de exclusão e a política de privacidade da Fase 1.
-- **Status:** em aberto.
-
-**O18. Consentimento, exportação e auditoria**
-- **Origem:** §11.1, §8.5 e §8.6.
-- **O que decidir:** tipos de consentimento, versionamento e revogação; formato e prazo de exportação; conteúdo e retenção do `AuditLog`; fluxo de resposta a titulares.
-- **Por que bloqueia:** a Fase 1 inclui consentimentos e LGPD básica.
-- **Status:** em aberto.
-
-**O23. Provedores de e-mail, fila, rate limiting, transcrição e base de alimentos**
-- **Origem:** §8.1, §17.6 e §17.7.
-- **O que decidir:** provedores de e-mail transacional, fila, rate limiting e transcrição; fonte e carga inicial da base de alimentos; fonte complementar de produtos industrializados.
-- **Por que bloqueia:** são dependências diretas da fundação (Fase 1).
 - **Status:** em aberto.
 
 ### Resolver depois
@@ -164,11 +154,30 @@ Foram levantadas 25 observações ao dividir o PRD. Destas, 4 bloqueiam a Fase 0
 - **Fase alvo:** antes da Fase 2 (onboarding).
 - **Status:** em aberto.
 
+**O18. Consentimento, exportação e auditoria**
+- **Origem:** §11.1, §8.5 e §8.6.
+- **Decisão provisória:** consentimento versionado guardado na tabela `Consent`, com texto, versão e data; exportação em JSON sob solicitação.
+- **Ainda em aberto:** fluxo de revogação, prazo de exportação e conteúdo/retenção do `AuditLog`.
+- **Fase alvo:** Fase 1; revisar antes da implementação de LGPD.
+- **Status:** decisão provisória.
+
 **O22. Gatilho de retenção e "fase 2" do WhatsApp**
 - **Origem:** §6.10, §15 (Fases 3, 5 e 6), §16 e §17.11.
 - **O que decidir:** metas D7/D30 que acionam o gatilho; se o WhatsApp sobe para a Fase 5; e o que significa "fase 2" na tabela de riscos, provável inconsistência com a Fase 6.
 - **Fase alvo:** antes do beta (Fase 3) e antes da Fase 5.
 - **Status:** em aberto.
+
+**O23. Provedores de e-mail, fila, rate limiting, transcrição e base de alimentos**
+- **Origem:** §8.1, §17.6 e §17.7.
+- **Decisão provisória:**
+  - e-mail transacional via provedor com plano gratuito, a escolher no plano de implementação;
+  - rate limiting no próprio banco no início;
+  - fila não é necessária na Fase 1;
+  - transcrição somente na Fase 4;
+  - base de alimentos inicial = Tabela TACO, arquivo fornecido pelo responsável.
+- **Ainda em aberto:** provedor de e-mail, provedor de transcrição, necessidade de fila quando o volume crescer e fonte complementar de produtos industrializados.
+- **Fase alvo:** Fase 1 (provisório); transcrição na Fase 4.
+- **Status:** decisão provisória.
 
 **O24. Modelo de IA e teto de custo**
 - **Origem:** §9, §8.4 e §17.2.
