@@ -21,35 +21,23 @@ Cópia integral de `docs/PRD.md`, seção 17:
 
 ## Observações da organização
 
-Foram levantadas 25 observações ao dividir o PRD. Destas, 4 bloqueiam a Fase 0, 2 bloqueiam a Fase 1 e 19 ficam para resolver depois (3 resolvidas e 2 com decisão provisória). A numeração O1–O25 é a da análise de organização e não corresponde à numeração da seção 17.
+Foram levantadas 25 observações ao dividir o PRD. Destas, 2 bloqueiam a Fase 0, 2 bloqueiam a Fase 1, 2 estão adiadas e 19 ficam para resolver depois (3 resolvidas e 2 com decisão provisória). A numeração O1–O25 é a da análise de organização e não corresponde à numeração da seção 17.
 
-> Atualização: O23 e O18 receberam decisões provisórias. O15 e O17 permanecem em aberto.
+> Atualização: O19 e O21 foram adiados (sem pré-venda por enquanto; sem CNPJ). O20 e O25 continuam em aberto até a landing de lista de espera. O23 e O18 têm decisões provisórias. O15 e O17 permanecem em aberto.
 
 ### Bloqueiam a Fase 0
 
-**O19. Critério de sucesso da Fase 0 ainda não definido**
-- **Origem:** §3.1, §15 (Fase 0) e §17.10.
-- **O que decidir:** número mínimo de pré-vendas e custo máximo por cadastro, antes de subir o primeiro anúncio; também o critério de seguir, ajustar ou parar.
-- **Por que bloqueia:** a §3.1 exige o critério antes do primeiro anúncio, mas a §17.10 ainda o deixa em aberto.
-- **Status:** em aberto.
-
 **O20. Pré-requisitos legais fora da Fase 0**
 - **Origem:** §11.4 e §15 (Fase 0).
-- **O que decidir:** incluir termos de uso, política de privacidade, verificação do nome no INPI, domínio e redes sociais, e CNPJ/MEI na checklist da Fase 0; definir responsável e ordem.
-- **Por que bloqueia:** a §11.4 exige termos e privacidade publicados antes do primeiro anúncio e nome verificado antes de investir em anúncios, mas a Fase 0 não lista esses itens.
-- **Status:** em aberto.
-
-**O21. Demonstração e pré-venda da Fase 0 sem definição**
-- **Origem:** §3.1 e §15 (Fase 0).
-- **O que decidir:** se a demonstração da análise é real ou simulada; preço e desconto da pré-venda; reembolso; prazo de entrega; termos; como cobrar, considerando a necessidade de CNPJ/MEI.
-- **Por que bloqueia:** a Fase 0 depende da landing page com demonstração e da pré-venda, mas os detalhes comerciais e operacionais não estão definidos.
-- **Status:** em aberto.
+- **O que decidir:** para a landing de lista de espera, definir termos de uso, política de privacidade e verificação do nome no INPI, domínio e redes sociais. CNPJ/MEI fica para quando houver cobrança.
+- **Por que bloqueia:** a §11.4 exige termos e privacidade publicados antes do primeiro anúncio e nome verificado antes de investir em anúncios.
+- **Status:** em aberto até a landing de lista de espera.
 
 **O25. Consentimento de pixel/PostHog e taxonomia de eventos**
 - **Origem:** §12 (landing page) e §13 (eventos).
-- **O que decidir:** mecanismo de consentimento para pixel e PostHog na landing page; eventos mínimos da Fase 0; depois, eventos para peso, água, texto/voz/código de barras, franquia esgotada, reembolso e exclusão de conta.
+- **O que decidir:** mecanismo de consentimento para pixel e PostHog na landing de lista de espera; eventos mínimos dessa landing; depois, eventos para peso, água, texto/voz/código de barras, franquia esgotada, reembolso e exclusão de conta.
 - **Por que bloqueia:** a landing page precisa instalar pixel e eventos de conversão com consentimento; sem isso, a Fase 0 não roda de forma compatível com a LGPD. A taxonomia completa pode ficar para depois.
-- **Status:** em aberto.
+- **Status:** em aberto até a landing de lista de espera.
 
 ### Bloqueiam a Fase 1
 
@@ -64,6 +52,18 @@ Foram levantadas 25 observações ao dividir o PRD. Destas, 4 bloqueiam a Fase 0
 - **O que decidir:** o que é apagado, anonimizado ou retido após a exclusão de conta; como conciliar o direito à exclusão com a guarda fiscal, contábil e de comprovantes de pagamento.
 - **Por que bloqueia:** afeta o modelo de dados, o fluxo de exclusão e a política de privacidade da Fase 1.
 - **Status:** em aberto.
+
+### Adiados
+
+**O19. Critério de sucesso da Fase 0**
+- **Origem:** §3.1, §15 (Fase 0) e §17.10.
+- **O que decidir (quando a pré-venda voltar):** número mínimo de pré-vendas e custo máximo por cadastro, antes de subir o primeiro anúncio; também o critério de seguir, ajustar ou parar.
+- **Status:** adiado (sem pré-venda por enquanto; sem CNPJ).
+
+**O21. Demonstração e pré-venda da Fase 0**
+- **Origem:** §3.1 e §15 (Fase 0).
+- **O que decidir (quando a pré-venda voltar):** se a demonstração da análise é real ou simulada; preço e desconto da pré-venda; reembolso; prazo de entrega; termos; como cobrar, considerando a necessidade de CNPJ/MEI.
+- **Status:** adiado (sem pré-venda por enquanto; sem CNPJ).
 
 ### Resolver depois
 
